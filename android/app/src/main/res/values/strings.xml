@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leet Hotel</string>
+    <string name="no_internet_message">İnternet bağlantısı yok.</string>
+    <string name="retry_button">Tekrar Dene</string>
+    <string name="exit_confirm_toast">Çıkmak için geri tuşuna tekrar basın</string>
+    <string name="external_app_missing">İlgili uygulama cihazda bulunamadı</string>
+    <string name="update_available_title">Yeni Güncelleme Mevcut</string>
+    <string name="update_available_message">Yeni sürüm (%1$s) hazır. Uygulamayı güncellemek ister misiniz?</string>
+    <string name="update_action">Güncelle</string>
+    <string name="update_later">Sonra</string>
+    <string name="update_downloading_title">Güncelleme İndiriliyor</string>
+    <string name="update_downloading_progress">İndiriliyor… %%%1$d</string>
+    <string name="update_downloading_unknown">İndiriliyor…</string>
+    <string name="update_cancel">İptal</string>
+    <string name="update_permission_title">Yükleme İzni Gerekli</string>
+    <string name="update_permission_message">Güncellemeyi kurabilmek için bilinmeyen uygulamalara yükleme izni verilmelidir.</string>
+    <string name="update_permission_action">Ayarları Aç</string>
+    <string name="update_failed_toast">Güncelleme indirilemedi</string>
+    <string name="update_invalid_apk_toast">İndirilen güncelleme paketi doğrulanamadı</string>
+</resources>

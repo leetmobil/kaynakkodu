@@ -1,0 +1,6 @@
+{
+  "name": "Habbo Retro Masaüstü İstemcisi",
+  "description": "Mevcut Habbo Retro oyununu geniş masaüstü tarayıcı ekranında doğrudan çalıştıran sade web uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
